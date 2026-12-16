@@ -22,6 +22,6 @@
 4.2. IsNullOrWhiteSpace
 4.3. out
 4.4. Add.
-5a. -
+5a. Ha kisebb 3nál akkor az i-t megszorozza 10-el majd kiírja
 5b. -
 5c. -
