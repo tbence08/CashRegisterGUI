@@ -14,7 +14,7 @@ namespace CashRegisterGUI
 
         private void Button3_Click(object? sender, EventArgs e)
         {
-          
+            Close();
         }
 
         private void Button2_Click(object? sender, EventArgs e)
@@ -29,7 +29,16 @@ namespace CashRegisterGUI
 
         private void Button1_Click(object? sender, EventArgs e)
         {
-            listBox1.Items.Add(textBox1.Text);
+            if (textBox1.Text == "")
+            {
+                MessageBox.Show("A termék neve nem lehet üres!", "Hiba", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+                listBox1.Items.Add(textBox1.Text + " – " + numericUpDown1.Value + " Ft");
+                textBox1.Text = "";
+                textBox1.Focus();
+            }
         }
 
         private void NumericUpDown1_Click(object? sender, EventArgs e)
