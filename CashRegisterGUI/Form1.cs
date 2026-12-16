@@ -12,6 +12,7 @@ namespace CashRegisterGUI
             button3.Click += Button3_Click;
         }
 
+
         private void Button3_Click(object? sender, EventArgs e)
         {
             Close();
